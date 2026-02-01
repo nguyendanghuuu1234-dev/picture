@@ -1,0 +1,7 @@
+[project]
+name = "cv-ct4-k17-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
